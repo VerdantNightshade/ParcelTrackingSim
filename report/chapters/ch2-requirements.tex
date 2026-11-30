@@ -43,31 +43,18 @@ The project does not cover:
 \end{itemize}
 
 \section{User Requirements \& Functional Specifications}
-Table~\ref{tab:requirements} lists the functional requirements.
-
-\begin{table}[h]
-\centering
-\caption{Functional requirements.}
-\label{tab:requirements}
-\renewcommand{\arraystretch}{1.3}
-\begin{tabularx}{\textwidth}{|p{0.1\textwidth}|X|}
-\hline
-\textbf{ID} & \textbf{Requirement}\\
-\hline
-FR1 & The user can add a parcel with the speed Standard, Express, or Overnight.\\
-\hline
-FR2 & Each new parcel gets a tracking ID that starts with \texttt{ORD} (\texttt{ORD1001}, \texttt{ORD1002}, and so on) and starts at Dispatch.\\
-\hline
-FR3 & The user can move a parcel to the next hub. A parcel cannot move past Delivered.\\
-\hline
-FR4 & The user can see the tracking history, the delivery days, and the fee of a parcel.\\
-\hline
-FR5 & The program rejects a tracking ID that is wrongly formed or not found.\\
-\hline
-FR6 & The program saves the parcels and each milestone in text files and loads them at start.\\
-\hline
-\end{tabularx}
-\end{table}
+The functional requirements are:
+\begin{itemize}
+\item The user can add a parcel with the speed Standard, Express, or Overnight.
+\item Each new parcel starts at Dispatch and gets a tracking ID that starts
+with \texttt{ORD}, such as \texttt{ORD1001}.
+\item The user can move a parcel to the next hub, but not past Delivered.
+\item The user can see the tracking history, the delivery days, and the fee of
+a parcel.
+\item The program rejects a tracking ID that is wrongly formed or not found.
+\item The program saves the parcels and each milestone in text files and loads
+them at start.
+\end{itemize}
 
 \section{Non-Functional Requirements}
 The program must use core Java only and must not use a database. It must not
