@@ -60,9 +60,7 @@ if (speed.equals("Express")) {
 \section{Class Diagram \& Architecture}
 Figure~\ref{fig:classdiagram} shows the classes and how they relate. A solid
 arrow means that a class holds another class. A dashed arrow means that a class
-uses another class. A hollow triangle means inheritance. \texttt{Main} reads
-the menu choice and calls \texttt{Tracker}. \texttt{Tracker} uses
-\texttt{Route}, \texttt{ManifestStore}, and \texttt{ParcelFactory}. The colors
+uses another class. A hollow triangle means inheritance. The colors
 mean: blue for the user interface, orange for logic, yellow for file storage,
 green for the model, purple for the parcel classes, and red for the exception.
 
@@ -188,16 +186,12 @@ through the four hubs. Part (b) shows the steps of the command
 \end{figure}
 
 \section{Data Structures \& File Storage Design}
-The program keeps the parcels in an \texttt{ArrayList} \cite{ref1}, the hubs in an array,
-and the history of each parcel in an \texttt{ArrayList} of milestones.
-
-The program uses two text files, one line per record, with commas between the
-values:
-
+The program keeps the hubs in an array. It keeps the parcels and their
+milestones in \texttt{ArrayList} objects \cite{ref1}. Two text files hold one
+record per line, with commas between the values:
 \begin{itemize}
-\item \texttt{manifest.txt}: tracking ID, speed, current hub.
-\item \texttt{status-log.txt}: tracking ID, hub, time.
+\item \texttt{manifest.txt}: tracking ID, speed, current hub. Each save
+replaces this file.
+\item \texttt{status-log.txt}: tracking ID, hub, time. The program only adds
+lines to the end.
 \end{itemize}
-
-The program replaces the manifest on every save. It only adds lines to the end
-of the status log.
