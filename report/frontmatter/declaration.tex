@@ -18,9 +18,9 @@ violated copyright while preparing this report.
 
 % Two columns of students. Each cell: blank space to sign, a line,
 % then the details (same pattern as the acknowledgement page).
-\newcommand{\declcell}[2]{%
+\newcommand{\declcell}[3]{%
   \parbox[t]{\linewidth}{\singlespacing
-  \rule{0pt}{2cm}\rule{0.85\linewidth}{0.4pt}\\[2pt]
+  \rule{0pt}{2cm}\signimage{1.6cm}{#3-with-date}\rule{0.85\linewidth}{0.4pt}\\[2pt]
   Signature with date\\
   Name: #1\\
   Roll: #2}}
@@ -28,8 +28,8 @@ violated copyright while preparing this report.
 \vspace{0.2cm}
 \noindent
 \begin{tabularx}{\textwidth}{@{}XX@{}}
-\declcell{Aayudh Chattarjee}{10200124032} & \declcell{Agniva Hait}{10200124041}\\[0.4cm]
-\declcell{Arunava Roy}{10200124034} & \declcell{Dwaipayan Datta}{10200124065}\\[0.4cm]
-\declcell{Nirjhar Debnath}{10200124021} &
+\declcell{Aayudh Chattarjee}{10200124032}{aayudh} & \declcell{Agniva Hait}{10200124041}{agniva}\\[0.4cm]
+\declcell{Arunava Roy}{10200124034}{arunava} & \declcell{Dwaipayan Datta}{10200124065}{dwaipayan}\\[0.4cm]
+\declcell{Nirjhar Debnath}{10200124021}{nirjhar} &
 \end{tabularx}
 \clearpage

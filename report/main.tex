@@ -80,6 +80,17 @@
 % Centered 14 pt bold title for the front-matter pages.
 \newcommand{\fronttitle}[1]{\begin{center}{\bfseries\fontsize{14}{17}\selectfont #1}\end{center}\vspace{6pt}}
 
+% ---------- Signatures ----------
+% Puts a signature image centered just above the signing line that follows
+% it. #1 is the height, which is the same for all signatures on a page.
+% #2 is the file name. It takes no width, so the layout does not change.
+% If the file is missing, the space stays blank for a pen signature.
+\newcommand{\signimage}[2]{%
+  \IfFileExists{images/signatures/#2.png}{%
+    \rlap{\makebox[0.85\linewidth]{\raisebox{2pt}{%
+      \includegraphics[height=#1,width=0.85\linewidth,keepaspectratio]%
+        {images/signatures/#2.png}}}}}{}}
+
 % ---------- Table of contents and lists ----------
 % The titles of Content, List of Figures and List of Tables come from
 % \fronttitle. The generated titles are left empty.
