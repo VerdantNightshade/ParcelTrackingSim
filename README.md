@@ -25,11 +25,11 @@ flowchart LR
 
 | Name | Roll number |
 | --- | --- |
-| Arunava Roy | 10200124034 |
-| Dwaipayan Datta | 10200124065 |
-| Aayudh Chattarjee | 10200124032 |
 | Nirjhar Debnath | 10200124021 |
+| Aayudh Chattarjee | 10200124032 |
+| Arunava Roy | 10200124034 |
 | Agniva Hait | 10200124041 |
+| Dwaipayan Datta | 10200124065 |
 
 ## 📚 Documentation guide
 

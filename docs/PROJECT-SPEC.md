@@ -2,17 +2,17 @@
 
 > **Written for:** Group 8 members and the OOP Lab faculty who evaluate the project.
 
-Group 8 received this project in the Object-Oriented Programming Lab (PCC-CS593) at Kalyani Government Engineering College, Department of Computer Science and Engineering. The academic year is 2026-2027 (Even Semester), 5th Semester, 3rd Year (CSE).
+Group 8 received this project in the Object-Oriented Programming Lab (PCC-CS593) at Kalyani Government Engineering College, Department of Computer Science and Engineering. The academic year is 2026-2027 (Odd Semester), 5th Semester, 3rd Year (CSE).
 
 ## 👥 Group members
 
 | # | Name | Roll number |
 | --- | --- | --- |
-| 1 | Arunava Roy | 10200124034 |
-| 2 | Dwaipayan Datta | 10200124065 |
-| 3 | Aayudh Chattarjee | 10200124032 |
-| 4 | Nirjhar Debnath | 10200124021 |
-| 5 | Agniva Hait | 10200124041 |
+| 1 | Nirjhar Debnath | 10200124021 |
+| 2 | Aayudh Chattarjee | 10200124032 |
+| 3 | Arunava Roy | 10200124034 |
+| 4 | Agniva Hait | 10200124041 |
+| 5 | Dwaipayan Datta | 10200124065 |
 
 ## 🎯 Objective
 
