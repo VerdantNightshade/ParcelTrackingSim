@@ -4,10 +4,13 @@
 # It also writes a docx copy with the same name, made with pandoc.
 # The docx holds the text only (for plagiarism checkers). Diagrams are not included.
 # reference.docx sets the fonts (Times New Roman).
+# Each run first deletes report/build, so it holds only the newest files.
 # Uses latexmk when it works. If latexmk fails (for example, Perl is missing),
 # it runs pdflatex three times instead, which also resolves the references.
 set -euo pipefail
 cd "$(dirname "$0")"
+
+rm -rf build
 
 if ! latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build main.tex; then
   echo "latexmk failed. Falling back to pdflatex."
