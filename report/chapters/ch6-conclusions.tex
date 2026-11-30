@@ -3,8 +3,7 @@
 \section{Summary of Work Done}
 The group built a parcel tracking simulator in core Java. It tracks parcels
 through four hubs, calculates the fee for three speeds, rejects invalid
-tracking IDs, and saves its data in text files. Unit tests check these
-features.
+tracking IDs, and saves its data in text files.
 
 \section{Key Learnings and Outcomes}
 The group learned the following from the project.
@@ -36,15 +35,10 @@ start (the manifest) and to add to the end of a file (the status log). We also
 learned to rebuild the objects from the files when the program starts, and to
 close each file after use with try-with-resources, also when an error happens.
 
-\textbf{Testing.} We learned to write unit tests that test one class at a
-time, to check the expected value against the actual value, and to run a build
-test before the unit tests. We learned to run all tests with one call.
-
 The outcomes of the project are:
 \begin{itemize}
 \item A working command-line program of about 400 lines of core Java.
 \item Three shipment speeds with their own delivery days and fees.
 \item Data that stays after the program closes.
-\item A build test and 50 unit tests with 109 checks that all pass.
 \item This report.
 \end{itemize}
