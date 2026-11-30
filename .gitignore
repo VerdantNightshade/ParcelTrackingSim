@@ -32,3 +32,12 @@ test-build/
 
 # LaTeX build output
 report/build/
+report/*.aux
+report/*.fdb_latexmk
+report/*.fls
+report/*.lof
+report/*.lot
+report/*.out
+report/*.pdf
+report/*.synctex.gz
+report/*.toc
