@@ -55,13 +55,18 @@
   elabel/.style={midway,font=\scriptsize,fill=white,inner sep=1pt},
 }
 
-\lstdefinestyle{java}{language=Java,basicstyle=\ttfamily\small,
-  keywordstyle=\color{codeKw},commentstyle=\color{codeCom},
-  stringstyle=\color{codeStr},frame=single,
+\usepackage{inconsolata}         % code font for blocks and \texttt
+% Shared by all code blocks: single line spacing, natural letter spacing,
+% and a frame that stays inside the page margins.
+\lstdefinestyle{block}{basicstyle=\ttfamily\small\linespread{1}\selectfont,
+  columns=fullflexible,keepspaces=true,
+  frame=single,framesep=3pt,framerule=0.4pt,
+  xleftmargin=3.4pt,xrightmargin=3.4pt,
   rulecolor=\color{gray},showstringspaces=false,breaklines=true}
-\lstdefinestyle{console}{basicstyle=\ttfamily\small,
-  frame=single,rulecolor=\color{gray},
-  showstringspaces=false,breaklines=true}
+\lstdefinestyle{java}{style=block,language=Java,
+  keywordstyle=\color{codeKw},commentstyle=\color{codeCom},
+  stringstyle=\color{codeStr}}
+\lstdefinestyle{console}{style=block}
 
 \onehalfspacing
 
@@ -87,8 +92,8 @@
 % If the file is missing, the space stays blank for a pen signature.
 \newcommand{\signimage}[2]{%
   \IfFileExists{images/signatures/#2.png}{%
-    \rlap{\makebox[0.85\linewidth]{\raisebox{2pt}{%
-      \includegraphics[height=#1,width=0.85\linewidth,keepaspectratio]%
+    \rlap{\makebox[\linewidth]{\raisebox{2pt}{%
+      \includegraphics[height=#1,width=\linewidth,keepaspectratio]%
         {images/signatures/#2.png}}}}}{}}
 
 % ---------- Table of contents and lists ----------

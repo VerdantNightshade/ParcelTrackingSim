@@ -20,17 +20,18 @@ unwavering support and blessings.
 
 % Two columns of students. Each cell: blank space to sign, a line, then the details.
 \newcommand{\ackcell}[3]{%
-  \parbox[t]{\linewidth}{\singlespacing
-  \rule{0pt}{2cm}\signimage{1.1cm}{#3-without-date}\rule{0.85\linewidth}{0.4pt}\\[2pt]
+  \parbox[t]{0.45\textwidth}{\singlespacing
+  \rule{0pt}{2cm}\signimage{1.1cm}{#3-without-date}\rule{\linewidth}{0.4pt}\\[2pt]
   Signature\\
   Name: #1\\
   Roll: #2}}
 
+% Two equal columns with a gap, from margin to margin.
 \vspace{0.2cm}
 \noindent
-\begin{tabularx}{\textwidth}{@{}XX@{}}
+\begin{tabular}{@{}p{0.45\textwidth}@{\hspace{0.1\textwidth}}p{0.45\textwidth}@{}}
 \ackcell{Aayudh Chattarjee}{10200124032}{aayudh} & \ackcell{Agniva Hait}{10200124041}{agniva}\\[0.4cm]
 \ackcell{Arunava Roy}{10200124034}{arunava} & \ackcell{Dwaipayan Datta}{10200124065}{dwaipayan}\\[0.4cm]
 \ackcell{Nirjhar Debnath}{10200124021}{nirjhar} &
-\end{tabularx}
+\end{tabular}
 \clearpage
