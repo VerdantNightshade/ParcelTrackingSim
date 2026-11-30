@@ -60,6 +60,7 @@
 % and a frame that stays inside the page margins.
 \lstdefinestyle{block}{basicstyle=\ttfamily\small\linespread{1}\selectfont,
   columns=fullflexible,keepspaces=true,
+  aboveskip=10pt,belowskip=10pt,
   frame=single,framesep=3pt,framerule=0.4pt,
   xleftmargin=3.4pt,xrightmargin=3.4pt,
   rulecolor=\color{gray},showstringspaces=false,breaklines=true}
@@ -122,9 +123,13 @@
 \captionsetup[figure]{labelsep=space,name={Fig.}}
 \captionsetup[table]{labelsep=space}
 
-% Paragraphs: no indent, 8 pt gap between them.
+% Paragraphs: no indent and no extra space before or after them, so the gap
+% between paragraphs is the same as the gap between lines. Lists follow the
+% same rule. The references set it in chapters/references.tex.
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{8pt plus 1pt}
+\setlength{\parskip}{0pt}
+\usepackage{enumitem}
+\setlist{nosep}
 
 % Pages that hold only floats start at the top, not in the middle.
 \makeatletter
